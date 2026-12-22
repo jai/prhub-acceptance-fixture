@@ -1,0 +1,2 @@
+Stage A fixture.
+A small change for the PR detail, diff and key-lines reads.
